@@ -1,0 +1,3 @@
+CDN = Content Delivery Network
+
+"Cross-origin" (CORS) refers to the browser security mechanism that restricts resource sharing between different origins (domain, protocol, or port).
